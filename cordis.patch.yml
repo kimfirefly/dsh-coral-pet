@@ -1,0 +1,10 @@
+# Bundle patch for dsh-coral-pet.
+# The host receives config below. File heartbeats are opt-in: set heartbeatFile
+# (or DSH_CORAL_PET_HEARTBEAT_FILE in the host environment) to enable one.
+
+- insert:
+    - id: coral-pet
+      name: 'dsh-coral-pet'
+      config:
+        route: '/api/coral-pet/state'
+        heartbeatMs: 5000
